@@ -1,0 +1,62 @@
+{
+  "wet_lab": {
+    "states": [
+      "Queued",
+      "In Progress",
+      "Blocked",
+      "Review",
+      "Done"
+    ],
+    "wip_limit": 3
+  },
+  "platform": {
+    "states": [
+      "Queued",
+      "In Progress",
+      "Blocked",
+      "Review",
+      "Done"
+    ],
+    "wip_limit": 5
+  },
+  "flagship": {
+    "states": [
+      "Queued",
+      "In Progress",
+      "Blocked",
+      "Review",
+      "Done"
+    ],
+    "wip_limit": 2
+  },
+  "X-BioFoundry Program": {
+    "methodology": "Waterfall"
+  },
+  "X-ProForge Program": {
+    "methodology": "Waterfall"
+  },
+  "ML Model Training & Evaluation": {
+    "methodology": "Waterfall"
+  },
+  "Wet-Lab / Biologics R&D": {
+    "methodology": "Waterfall"
+  },
+  "Software & Agentic AI Infrastructure": {
+    "methodology": "Waterfall"
+  },
+  "Cross-Functional Program Coordination": {
+    "methodology": "Waterfall"
+  },
+  "Risk & Decision Governance": {
+    "methodology": "Waterfall"
+  },
+  "Resource & Timeline Planning": {
+    "methodology": "Waterfall"
+  },
+  "Methodology Derivation Note (Stacey Complexity Model)": {
+    "methodology": "Waterfall"
+  },
+  "Requirements Certainty and Technology/Methodology Certainty (Low/Medium/High) are assessed per the PMI Agile Practice Guide's Stacey Complexity Model. Low certainty on either axis pushes a workstream toward Agile/adaptive delivery; High certainty on both axes supports predictive (Waterfall) delivery; mixed profiles support Hybrid. This is the analytical basis for the PM Methodology column, not an assertion.": {
+    "methodology": "Waterfall"
+  }
+}

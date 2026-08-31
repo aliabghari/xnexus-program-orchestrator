@@ -1,0 +1,30 @@
+{
+  "entity": "Osimertinib",
+  "chembl_id": "CHEMBL3137343",
+  "formula": "C28H33N7O2",
+  "mw": 499.62,
+  "mechanism_of_action": "Third-generation, irreversible EGFR tyrosine kinase inhibitor (TKI) that targets both sensitizing and T790M resistance mutations.",
+  "bioactivity_data": [
+    {
+      "assay": "Inhibition of EGFR (L858R/T790M recombinant)",
+      "metric": "IC50",
+      "value": 12.0,
+      "unit": "nM",
+      "reference": "PMID: 25170941"
+    },
+    {
+      "assay": "Inhibition of EGFR (wild-type recombinant)",
+      "metric": "IC50",
+      "value": 184.0,
+      "unit": "nM",
+      "reference": "PMID: 25170941"
+    },
+    {
+      "assay": "Inhibition of EGFR (exon 19 deletion/T790M recombinant)",
+      "metric": "IC50",
+      "value": 6.0,
+      "unit": "nM",
+      "reference": "PMID: 25170941"
+    }
+  ]
+}

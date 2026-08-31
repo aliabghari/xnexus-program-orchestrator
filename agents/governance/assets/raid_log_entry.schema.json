@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RAIDLogEntry",
+  "type": "object",
+  "properties": {
+    "item_id": {
+      "type": "string",
+      "pattern": "^(R|A|I|D)[0-9]{3}$"
+    },
+    "raid_type": {
+      "type": "string",
+      "enum": ["Risk", "Assumption", "Issue", "Dependency"]
+    },
+    "workstream_area": {
+      "type": "string",
+      "enum": [
+        "X-BioFoundry Program",
+        "X-ProForge Program",
+        "ML Model Training & Evaluation",
+        "Software & Agentic AI Infrastructure",
+        "Wet-Lab / Biologics R&D",
+        "Risk & Decision Governance",
+        "Resource & Timeline Planning",
+        "Cross-Functional Program Coordination"
+      ]
+    },
+    "summary_description": {
+      "type": "string"
+    },
+    "impact_area": {
+      "type": "string"
+    },
+    "probability": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "impact": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "risk_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25
+    },
+    "severity_level": {
+      "type": "string",
+      "enum": ["Low", "Medium", "High"]
+    },
+    "response_strategy": {
+      "type": "string"
+    },
+    "mitigation_action_plan": {
+      "type": "string"
+    },
+    "trigger_decision_gate": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "residual_risk_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "item_id",
+    "raid_type",
+    "workstream_area",
+    "summary_description",
+    "impact_area",
+    "probability",
+    "impact",
+    "risk_score",
+    "severity_level",
+    "response_strategy",
+    "mitigation_action_plan",
+    "owner",
+    "status"
+  ],
+  "additionalProperties": false
+}

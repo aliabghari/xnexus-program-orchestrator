@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CandidateTriageAuditEntry",
+  "type": "object",
+  "properties": {
+    "audit_id": {
+      "type": "string",
+      "pattern": "^AUD-[0-9]{5}$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "candidate_name": {
+      "type": "string"
+    },
+    "triage_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "eval_status": {
+      "type": "string",
+      "enum": ["Approved", "Flagged", "Rejected"]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "open_targets_score": {
+      "type": "number"
+    },
+    "depmap_score": {
+      "type": "number"
+    },
+    "max_vital_expression_tpm": {
+      "type": "number"
+    },
+    "binding_affinity_nm": {
+      "type": "number"
+    },
+    "expected_monetary_value": {
+      "type": "number"
+    },
+    "net_roi": {
+      "type": "number"
+    },
+    "cpi_impact": {
+      "type": "number"
+    },
+    "spi_impact": {
+      "type": "number"
+    },
+    "human_approval": {
+      "type": "object",
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Pending", "Approved", "Denied"]
+        },
+        "approver": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string"
+        }
+      },
+      "required": ["required", "status"]
+    },
+    "uncertainty_score": {
+      "type": "number"
+    },
+    "information_value_score": {
+      "type": "number"
+    },
+    "uncertainty_rationale": {
+      "type": "string"
+    },
+    "selection_mode": {
+      "type": "string",
+      "enum": ["active_learning", "composite_only"]
+    },
+    "qa_qc_status": {
+      "type": "string",
+      "enum": ["pass", "flagged"]
+    },
+    "qa_qc_rationale": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "audit_id",
+    "timestamp",
+    "candidate_name",
+    "triage_score",
+    "eval_status",
+    "open_targets_score",
+    "depmap_score",
+    "max_vital_expression_tpm",
+    "binding_affinity_nm",
+    "human_approval"
+  ]
+}
